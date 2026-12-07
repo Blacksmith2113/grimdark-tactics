@@ -6,4 +6,4 @@ Grimdark Tactics is a 2D turn-based tactical strategy game inspired by tabletop 
 [Project Specyfication](docs/specification.md): vision, requirements, MVP
 
 ## Tech Stack
-Godot 4 (.NET) · C# / .NET 8 · VS Code · Git + GitHub · wbudowane TileMap, AStarGrid2D, sygnały i Resource
+Godot 4 (.NET) · C# / .NET 10 · VS Code · Git + GitHub · wbudowane TileMap, AStarGrid2D, sygnały i Resource
