@@ -16,14 +16,4 @@ public partial class Game : Godot.Node
 	public override void _Process(double delta)
 	{
 	}
-	public override void _Input(InputEvent @event)
-   {
-		if (@event is InputEventKey key &&
-			key.Keycode == Key.Escape &&
-			key.Pressed	&&
-			!key.Echo)
-		{
-				_pauseMenu.TogglePause();
-		}
-	}
 }
