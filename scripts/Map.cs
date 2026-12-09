@@ -1,7 +1,7 @@
 using Godot;
 using System;
 
-public partial class Map : Sprite2D
+public partial class Map : Node2D
 {
 	private bool _isLeftClickHeld = false;
 	private Vector2 _clickedMouse;
