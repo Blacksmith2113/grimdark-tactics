@@ -1,6 +1,7 @@
 using Godot;
 using System;
 
+
 public partial class PauseMenu : Control
 {
 	// Called when the node enters the scene tree for the first time.
@@ -47,6 +48,7 @@ public partial class PauseMenu : Control
 			!key.Echo)
 		{
 				TogglePause();
+				GetViewport().SetInputAsHandled();
 		}
 	}
 }
