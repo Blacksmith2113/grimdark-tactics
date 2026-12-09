@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Wh40kTabletop"
+config/name="Grimdark-Tactics"
 run/main_scene="uid://bktpldi2mon80"
 config/features=PackedStringArray("4.8", "C#", "Forward Plus")
 config/icon="res://icon.svg"
@@ -24,7 +24,7 @@ window/stretch/mode="canvas_items"
 
 [dotnet]
 
-project/assembly_name="Wh40kTabletop"
+project/assembly_name="GrimdarkTactics"
 
 [physics]
 
