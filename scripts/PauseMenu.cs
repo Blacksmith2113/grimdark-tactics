@@ -6,7 +6,6 @@ public partial class PauseMenu : Control
 {
 	// Called when the node enters the scene tree for the first time.
 
-
 	public override void _Ready()
 	{
 		ProcessMode = ProcessModeEnum.Always;
@@ -17,14 +16,12 @@ public partial class PauseMenu : Control
 		var mainMenu = GetNode<Button>("ColorRect/VBoxContainer/ButtonMainMenu");
 		var exitToDesktop = GetNode<Button>("ColorRect/VBoxContainer/ButtonExitGame");
 
-
 		resume.Pressed += OnResumePressed;
 		mainMenu.Pressed += OnExitToMainMenuPressed;
 		exitToDesktop.Pressed += OnExitToDesktop;
 	}
 
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
-
 
 	public override void _Process(double delta)
 	{

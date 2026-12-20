@@ -11,6 +11,7 @@ public partial class TableMap : Node2D
 
 	// Called when the node enters the scene tree for the first time.
 
+
 	public override void _Ready()
 	{
 		_camera = GetNode<MainCamera>("../Camera2D");
@@ -19,6 +20,7 @@ public partial class TableMap : Node2D
 	}
 
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
+
 
 	public override void _Process(double delta)
 	{
@@ -31,7 +33,6 @@ public partial class TableMap : Node2D
 			_isLeftClickHeld = true;
 			_clickedMouse = GetViewport().GetMousePosition();
 			_clickedCamera = GlobalPosition; // pozycja mapy, nie kamery
-
 		}
 	}
 
@@ -43,7 +44,7 @@ public partial class TableMap : Node2D
 		}
 		if (@event is InputEventMouseMotion mouseMotion && _isLeftClickHeld)
 		{
-			GD.Print($"clickedMouse: {_clickedMouse}, clickedCamera: {_clickedCamera}, mousePos: {mouseMotion.Position}");
+
 			var currentMouse = GetViewport().GetMousePosition();
 			GlobalPosition = _clickedCamera + (currentMouse - _clickedMouse);
 		}
