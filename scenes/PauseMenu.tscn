@@ -42,12 +42,13 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
+offset_left = -161.5
+offset_top = -137.5
+offset_right = 161.5
+offset_bottom = 137.5
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = 30
 
 [node name="ButtonResume" type="Button" parent="ColorRect/VBoxContainer" unique_id=1102544827]
 layout_mode = 2
@@ -59,6 +60,16 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_g4jo0")
 theme_override_styles/hover = SubResource("StyleBoxFlat_komsw")
 text = "Resume"
 
+[node name="ButtonOptions" type="Button" parent="ColorRect/VBoxContainer" unique_id=586391602]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_g4jo0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_g4jo0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_komsw")
+text = "Options"
+
 [node name="ButtonMainMenu" type="Button" parent="ColorRect/VBoxContainer" unique_id=1698214262]
 layout_mode = 2
 size_flags_vertical = 3
@@ -67,4 +78,14 @@ theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_g4jo0")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_g4jo0")
 theme_override_styles/hover = SubResource("StyleBoxFlat_komsw")
-text = "Exit to main menu"
+text = "Return to main menu"
+
+[node name="ButtonExitGame" type="Button" parent="ColorRect/VBoxContainer" unique_id=523677571]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_g4jo0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_g4jo0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_komsw")
+text = "Return to desktop"

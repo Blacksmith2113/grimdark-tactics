@@ -9,8 +9,8 @@ public partial class MainMenu : Control
 	{
 		var exit = GetNode<Button>("VBoxContainer/ButtonExit");
 		var play = GetNode<Button>("VBoxContainer/ButtonPlay");
-		exit.Pressed += onExitPressed;
-		play.Pressed += onPlayPressed;
+		exit.Pressed += OnExitPressed;
+		play.Pressed += OnPlayPressed;
 	}
 
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -18,11 +18,11 @@ public partial class MainMenu : Control
 	{
 	}
 
-	public void onExitPressed()
+	public void OnExitPressed()
 	{
 		GetTree().Quit();
 	}
-	public void onPlayPressed()
+	public void OnPlayPressed()
 	{
 		GetTree().ChangeSceneToFile("res://scenes/game.tscn");
 	}

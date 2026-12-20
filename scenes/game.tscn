@@ -1,13 +1,13 @@
 [gd_scene format=4 uid="uid://cqbenf0aklo3e"]
 
 [ext_resource type="Script" uid="uid://cyqxrbggn5uyl" path="res://scripts/Game.cs" id="1_lbhrr"]
-[ext_resource type="Script" uid="uid://balcggp7jcil0" path="res://scripts/Camera2d.cs" id="2_lnu2h"]
+[ext_resource type="Script" uid="uid://balcggp7jcil0" path="res://scripts/MainCamera.cs" id="2_lnu2h"]
 [ext_resource type="Script" uid="uid://x4l712otuieb" path="res://scripts/TableMap.cs" id="3_iywne"]
 [ext_resource type="TileSet" uid="uid://k3pdtv32nxcj" path="res://assets/tilesets/rock_ground.tres" id="3_p57ef"]
 [ext_resource type="PackedScene" uid="uid://bmin8hr1qcejn" path="res://scenes/PauseMenu.tscn" id="6_p57ef"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_iywne"]
-size = Vector2(1440, 1056)
+size = Vector2(2880, 2112)
 
 [node name="Game" type="Node2D" unique_id=1397474175]
 script = ExtResource("1_lbhrr")
@@ -25,7 +25,7 @@ scale = Vector2(0.5, 0.5)
 tile_set = ExtResource("3_p57ef")
 
 [node name="Area2D" type="Area2D" parent="TableMap" unique_id=1170443348]
-visible = false
+position = Vector2(1440, 1056)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TableMap/Area2D" unique_id=426004479]
 shape = SubResource("RectangleShape2D_iywne")
@@ -33,7 +33,7 @@ shape = SubResource("RectangleShape2D_iywne")
 [node name="LogicGrid" type="Node2D" parent="TableMap" unique_id=1616525179]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=515380251]
-anchor_mode = 0
+position = Vector2(1440, 1056)
 position_smoothing_enabled = true
 drag_horizontal_enabled = true
 drag_vertical_enabled = true

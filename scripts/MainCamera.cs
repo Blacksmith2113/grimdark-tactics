@@ -1,16 +1,18 @@
-using Godot;
 using System;
+using Godot;
 
-public partial class Camera2d : Camera2D
+public partial class MainCamera : Camera2D
 {
 	// Called when the node enters the scene tree for the first time.
+
 	public override void _Ready()
 	{
 		AnchorMode = AnchorModeEnum.DragCenter;
-		Zoom = new Vector2(1f, 1f);
+		Zoom = new Vector2(0.5f, 0.5f);
 	}
 
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
+
 	public override void _Process(double delta)
 	{
 	}
@@ -27,7 +29,7 @@ public partial class Camera2d : Camera2D
 			{
 				Zoom -= new Vector2(0.2f, 0.2f);
 			}
-			float zoomLimit = Math.Clamp(Zoom.X, 0.95f, 3f);
+			float zoomLimit = Math.Clamp(Zoom.X, 0.5f, 3f);
 			Zoom = new Vector2(zoomLimit, zoomLimit);
 		}
 	}
