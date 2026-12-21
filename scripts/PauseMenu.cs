@@ -27,6 +27,15 @@ public partial class PauseMenu : Control
 	{
 	}
 
+	public override void _Input(InputEvent @event)
+	{
+		if (@event.IsActionPressed(PauseAction))
+		{
+			TogglePause();
+			GetViewport().SetInputAsHandled();
+		}
+	}
+
 	private void TogglePause()
 	{
 		bool isPaused = !GetTree().Paused;
@@ -48,13 +57,5 @@ public partial class PauseMenu : Control
 	private void OnExitToDesktop()
 	{
 		GetTree().Quit();
-	}
-	public override void _Input(InputEvent @event)
-	{
-		if (@event.IsActionPressed(PauseAction))
-		{
-			TogglePause();
-			GetViewport().SetInputAsHandled();
-		}
 	}
 }

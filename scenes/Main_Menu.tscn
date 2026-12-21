@@ -2,7 +2,6 @@
 
 [ext_resource type="Texture2D" uid="uid://b8c41lx81rgrp" path="res://assets/images/background.jpg" id="1_jfien"]
 [ext_resource type="Script" uid="uid://b0vs5h280daxw" path="res://scripts/MainMenu.cs" id="1_y2rfe"]
-[ext_resource type="PackedScene" uid="uid://cqbenf0aklo3e" path="res://scenes/game.tscn" id="2_0bfng"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7g42v"]
 texture = ExtResource("1_jfien")
@@ -31,7 +30,6 @@ grow_vertical = 2
 script = ExtResource("1_y2rfe")
 _exit = NodePath("VBoxContainer/ButtonExit")
 _play = NodePath("VBoxContainer/ButtonPlay")
-GameScene = ExtResource("2_0bfng")
 
 [node name="Panel" type="Panel" parent="." unique_id=247202206]
 layout_mode = 1
