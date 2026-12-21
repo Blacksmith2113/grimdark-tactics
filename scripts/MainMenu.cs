@@ -1,31 +1,28 @@
 using System;
 using Godot;
-using Godot.NativeInterop;
 
 public partial class MainMenu : Control
 {
-	// Called when the node enters the scene tree for the first time.
+	[Export] private Button _exit;
+	[Export] private Button _play;
 
+	private const string GameScenePath = "res://scenes/game.tscn";
 	public override void _Ready()
 	{
-		var exit = GetNode<Button>("VBoxContainer/ButtonExit");
-		var play = GetNode<Button>("VBoxContainer/ButtonPlay");
-		exit.Pressed += OnExitPressed;
-		play.Pressed += OnPlayPressed;
+		_exit.Pressed += OnExitPressed;
+		_play.Pressed += OnPlayPressed;
 	}
-
-	// Called every frame. 'delta' is the elapsed time since the previous frame.
 
 	public override void _Process(double delta)
 	{
 	}
 
-	public void OnExitPressed()
+	private void OnExitPressed()
 	{
 		GetTree().Quit();
 	}
-	public void OnPlayPressed()
+	private void OnPlayPressed()
 	{
-		GetTree().ChangeSceneToFile("res://scenes/game.tscn");
+		GetTree().ChangeSceneToFile(GameScenePath);
 	}
 }

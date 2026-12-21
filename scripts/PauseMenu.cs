@@ -4,7 +4,13 @@ using Godot;
 
 public partial class PauseMenu : Control
 {
-	// Called when the node enters the scene tree for the first time.
+	[Export] private Button _resume;
+	[Export] private Button _mainMenu;
+	[Export] private Button _exitToDesktop;
+
+	private const string PauseAction = "pause";
+
+	private const string MainMenuScenePath = "res://scenes/Main_Menu.tscn";
 
 	public override void _Ready()
 	{
@@ -12,49 +18,40 @@ public partial class PauseMenu : Control
 
 		Hide();
 
-		var resume = GetNode<Button>("ColorRect/VBoxContainer/ButtonResume");
-		var mainMenu = GetNode<Button>("ColorRect/VBoxContainer/ButtonMainMenu");
-		var exitToDesktop = GetNode<Button>("ColorRect/VBoxContainer/ButtonExitGame");
-
-		resume.Pressed += OnResumePressed;
-		mainMenu.Pressed += OnExitToMainMenuPressed;
-		exitToDesktop.Pressed += OnExitToDesktop;
+		_resume.Pressed += OnResumePressed;
+		_mainMenu.Pressed += OnExitToMainMenuPressed;
+		_exitToDesktop.Pressed += OnExitToDesktop;
 	}
-
-	// Called every frame. 'delta' is the elapsed time since the previous frame.
 
 	public override void _Process(double delta)
 	{
 	}
 
-	public void TogglePause()
+	private void TogglePause()
 	{
 		bool isPaused = !GetTree().Paused;
 		GetTree().Paused = isPaused;
 		Visible = isPaused;
 	}
 
-	public void OnResumePressed()
+	private void OnResumePressed()
 	{
 		TogglePause();
 	}
 
-	public void OnExitToMainMenuPressed()
+	private void OnExitToMainMenuPressed()
 	{
 		GetTree().Paused = false;
-		GetTree().ChangeSceneToFile("res://scenes/Main_Menu.tscn");
+		GetTree().ChangeSceneToFile(MainMenuScenePath);
 	}
 
-	public void OnExitToDesktop()
+	private void OnExitToDesktop()
 	{
 		GetTree().Quit();
 	}
 	public override void _Input(InputEvent @event)
 	{
-		if (@event is InputEventKey key &&
-			key.Keycode == Key.Escape &&
-			key.Pressed &&
-			!key.Echo)
+		if (@event.IsActionPressed(PauseAction))
 		{
 			TogglePause();
 			GetViewport().SetInputAsHandled();

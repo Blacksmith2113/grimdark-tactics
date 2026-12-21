@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bmin8hr1qcejn"]
 
 [ext_resource type="Script" uid="uid://c1ebuo7gx3qke" path="res://scripts/PauseMenu.cs" id="1_jvnd5"]
+[ext_resource type="PackedScene" uid="uid://bktpldi2mon80" path="res://scenes/Main_Menu.tscn" id="2_g4jo0"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4jo0"]
 bg_color = Color(0.18717611, 0.18717617, 0.18717602, 1)
@@ -16,7 +17,7 @@ corner_radius_top_right = 20
 corner_radius_bottom_right = 20
 corner_radius_bottom_left = 20
 
-[node name="PauseMenu" type="Control" unique_id=706009456]
+[node name="PauseMenu" type="Control" unique_id=706009456 node_paths=PackedStringArray("_resume", "_mainMenu", "_exitToDesktop")]
 process_mode = 2
 layout_mode = 3
 anchors_preset = 15
@@ -25,6 +26,10 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_jvnd5")
+_resume = NodePath("ColorRect/VBoxContainer/ButtonResume")
+_mainMenu = NodePath("ColorRect/VBoxContainer/ButtonMainMenu")
+_exitToDesktop = NodePath("ColorRect/VBoxContainer/ButtonExitToDesktop")
+MainMenuScene = ExtResource("2_g4jo0")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=269826822]
 layout_mode = 1
@@ -80,7 +85,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_g4jo0")
 theme_override_styles/hover = SubResource("StyleBoxFlat_komsw")
 text = "Return to main menu"
 
-[node name="ButtonExitGame" type="Button" parent="ColorRect/VBoxContainer" unique_id=523677571]
+[node name="ButtonExitToDesktop" type="Button" parent="ColorRect/VBoxContainer" unique_id=523677571]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_colors/font_hover_color = Color(0, 0, 0, 1)

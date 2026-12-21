@@ -7,20 +7,13 @@ public partial class TableMap : Node2D
 	private bool _isLeftClickHeld = false;
 	private Vector2 _clickedMouse;
 	private Vector2 _clickedCamera;
-	Camera2D _camera;
-
-	// Called when the node enters the scene tree for the first time.
-
+	[Export] private Camera2D _camera;
+	[Export] private Area2D _mapArea;
 
 	public override void _Ready()
 	{
-		_camera = GetNode<MainCamera>("../Camera2D");
-		var area = GetNode<Area2D>("Area2D");
-		area.InputEvent += OnMapClicked;
+		_mapArea.InputEvent += OnMapClicked;
 	}
-
-	// Called every frame. 'delta' is the elapsed time since the previous frame.
-
 
 	public override void _Process(double delta)
 	{
