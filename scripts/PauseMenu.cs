@@ -4,13 +4,12 @@ using Godot;
 
 public partial class PauseMenu : Control
 {
+	private const string MainMenuScenePath = "res://scenes/Main_Menu.tscn";
+	private const string PauseAction = "pause";
+
 	[Export] private Button _resume;
 	[Export] private Button _mainMenu;
 	[Export] private Button _exitToDesktop;
-
-	private const string PauseAction = "pause";
-
-	private const string MainMenuScenePath = "res://scenes/Main_Menu.tscn";
 
 	public override void _Ready()
 	{

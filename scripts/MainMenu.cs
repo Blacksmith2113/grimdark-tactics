@@ -3,10 +3,11 @@ using Godot;
 
 public partial class MainMenu : Control
 {
+	private const string GameScenePath = "res://scenes/game.tscn";
+	
 	[Export] private Button _exit;
 	[Export] private Button _play;
 
-	private const string GameScenePath = "res://scenes/game.tscn";
 	public override void _Ready()
 	{
 		_exit.Pressed += OnExitPressed;
