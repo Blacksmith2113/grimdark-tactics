@@ -5,6 +5,8 @@
 [ext_resource type="Script" uid="uid://x4l712otuieb" path="res://scripts/TableMap.cs" id="3_iywne"]
 [ext_resource type="TileSet" uid="uid://k3pdtv32nxcj" path="res://assets/tilesets/rock_ground.tres" id="3_p57ef"]
 [ext_resource type="PackedScene" uid="uid://dxdofkxexiuue" path="res://scenes/Model.tscn" id="4_p57ef"]
+[ext_resource type="Resource" uid="uid://kutxwmhnb26v" path="res://data/berzerker.tres" id="5_u5sy4"]
+[ext_resource type="Resource" uid="uid://dx8lsj1k5eqnu" path="res://data/terminator.tres" id="6_gee14"]
 [ext_resource type="PackedScene" uid="uid://bmin8hr1qcejn" path="res://scenes/PauseMenu.tscn" id="6_p57ef"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_iywne"]
@@ -31,6 +33,11 @@ shape = SubResource("RectangleShape2D_iywne")
 
 [node name="Model" parent="Models" unique_id=580279631 instance=ExtResource("4_p57ef")]
 position = Vector2(1440, 1056)
+_data = ExtResource("5_u5sy4")
+
+[node name="Model2" parent="Models" unique_id=352417105 instance=ExtResource("4_p57ef")]
+position = Vector2(1000, 500)
+_data = ExtResource("6_gee14")
 
 [node name="MainCamera" type="Camera2D" parent="." unique_id=515380251 node_paths=PackedStringArray("_tableMap")]
 position = Vector2(1440, 1056)

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ModelData" format=3 uid="uid://kutxwmhnb26v"]
+
+[ext_resource type="Texture2D" uid="uid://kkwyswgk2a6h" path="res://assets/placeholder/berzerker.png" id="1_3d7mk"]
+[ext_resource type="Script" uid="uid://d2fqvauxxlg5y" path="res://scripts/ModelData.cs" id="1_4gm2q"]
+
+[resource]
+script = ExtResource("1_4gm2q")
+Texture = ExtResource("1_3d7mk")
+metadata/_custom_type_script = "uid://d2fqvauxxlg5y"

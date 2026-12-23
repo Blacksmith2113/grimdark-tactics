@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ModelData" format=3 uid="uid://dx8lsj1k5eqnu"]
+
+[ext_resource type="Script" uid="uid://d2fqvauxxlg5y" path="res://scripts/ModelData.cs" id="1_8hsg4"]
+[ext_resource type="Texture2D" uid="uid://kkwyswgk2a6h" path="res://assets/placeholder/berzerker.png" id="1_fieqq"]
+
+[resource]
+script = ExtResource("1_8hsg4")
+BaseDiameter = 40.0
+Texture = ExtResource("1_fieqq")
+metadata/_custom_type_script = "uid://d2fqvauxxlg5y"
