@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://balcggp7jcil0" path="res://scripts/MainCamera.cs" id="2_lnu2h"]
 [ext_resource type="Script" uid="uid://x4l712otuieb" path="res://scripts/TableMap.cs" id="3_iywne"]
 [ext_resource type="TileSet" uid="uid://k3pdtv32nxcj" path="res://assets/tilesets/rock_ground.tres" id="3_p57ef"]
+[ext_resource type="PackedScene" uid="uid://dxdofkxexiuue" path="res://scenes/Model.tscn" id="4_p57ef"]
 [ext_resource type="PackedScene" uid="uid://bmin8hr1qcejn" path="res://scenes/PauseMenu.tscn" id="6_p57ef"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_iywne"]
@@ -25,6 +26,11 @@ position = Vector2(1440, 1056)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TableMap/MapArea" unique_id=426004479]
 shape = SubResource("RectangleShape2D_iywne")
+
+[node name="Models" type="Node2D" parent="." unique_id=1106262280]
+
+[node name="Model" parent="Models" unique_id=580279631 instance=ExtResource("4_p57ef")]
+position = Vector2(1440, 1056)
 
 [node name="MainCamera" type="Camera2D" parent="." unique_id=515380251 node_paths=PackedStringArray("_tableMap")]
 position = Vector2(1440, 1056)

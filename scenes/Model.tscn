@@ -1,15 +1,14 @@
 [gd_scene format=3 uid="uid://dxdofkxexiuue"]
 
-[ext_resource type="Texture2D" uid="uid://kkwyswgk2a6h" path="res://assets/images/berzerker.png" id="1_4otaj"]
+[ext_resource type="Texture2D" uid="uid://kkwyswgk2a6h" path="res://assets/placeholder/berzerker.png" id="1_4otaj"]
+[ext_resource type="Script" uid="uid://bcvxv7uj4cd01" path="res://scripts/Model.cs" id="1_ol12v"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_ol12v"]
+[node name="Model" type="Area2D" unique_id=580279631 node_paths=PackedStringArray("_sprite", "_collisionShape")]
+script = ExtResource("1_ol12v")
+_sprite = NodePath("Sprite2D")
+_collisionShape = NodePath("CollisionShape2D")
 
-[node name="Model" type="Node2D" unique_id=3014356]
-
-[node name="Area2D" type="Area2D" parent="." unique_id=576949937]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1254586447]
-shape = SubResource("RectangleShape2D_ol12v")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1301527606]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1635742152]
 texture = ExtResource("1_4otaj")
