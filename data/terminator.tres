@@ -5,6 +5,6 @@
 
 [resource]
 script = ExtResource("1_8hsg4")
-BaseDiameter = 40.0
+BaseDiameterMm = 40.0
 Texture = ExtResource("1_fieqq")
 metadata/_custom_type_script = "uid://d2fqvauxxlg5y"

@@ -8,8 +8,13 @@ public partial class Model : Area2D
 
 	public override void _Ready()
 	{
+		if (_data == null)
+		{
+			GD.PushError($"{Name}: assign ModelData in the inspector");
+			return;
+		}
 		_sprite.Texture = _data.Texture;
-		float diameterPx = TableScale.MillimetersToPixels(_data.BaseDiameter);
+		float diameterPx = TableScale.MillimetersToPixels(_data.BaseDiameterMm);
 		float spriteScale = diameterPx / _sprite.Texture.GetWidth();
 		var circleShape = new CircleShape2D();
 		circleShape.Radius = diameterPx / 2;
