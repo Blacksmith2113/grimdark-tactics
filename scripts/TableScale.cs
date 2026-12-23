@@ -3,8 +3,8 @@ public static class TableScale
     const int PixelsPerInch = 64;
     const float MilimitersPerInch = 25.4f;
 
-    static float ConvertMilimetersToPixels(float baseSize)
+    static float MilimetersToPixels(float milimeters)
     {
-        return baseSize / MilimitersPerInch;
+        return (milimeters / MilimitersPerInch) * PixelsPerInch;
     }
 }
