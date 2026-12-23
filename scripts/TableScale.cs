@@ -1,10 +1,10 @@
 public static class TableScale
 {
-    const int PixelsPerInch = 64;
-    const float MilimitersPerInch = 25.4f;
+	const int PixelsPerInch = 64;
+	const float MillimitersPerInch = 25.4f;
 
-    static float MilimetersToPixels(float milimeters)
-    {
-        return (milimeters / MilimitersPerInch) * PixelsPerInch;
-    }
+	public static float MillimetersToPixels(float millimeters)
+	{
+		return (millimeters / MillimitersPerInch) * PixelsPerInch;
+	}
 }
