@@ -62,11 +62,23 @@ public partial class MainCamera : Camera2D
 		Vector2 minLimit = _mapRect.Position + halfView;
 		Vector2 maxLimit = _mapRect.End - halfView;
 		float x;
-		if (minLimit.X > maxLimit.X) x = _mapRect.GetCenter().X;
-		else x = Mathf.Clamp(Position.X, minLimit.X, maxLimit.X);
+		if (minLimit.X > maxLimit.X)
+		{
+			x = _mapRect.GetCenter().X;
+		}
+		else
+		{
+			x = Mathf.Clamp(Position.X, minLimit.X, maxLimit.X);
+		}
 		float y;
-		if (minLimit.Y > maxLimit.Y) y = _mapRect.GetCenter().Y;
-		else y = Mathf.Clamp(Position.Y, minLimit.Y, maxLimit.Y);
+		if (minLimit.Y > maxLimit.Y)
+		{
+			y = _mapRect.GetCenter().Y;
+		}
+		else
+		{
+			y = Mathf.Clamp(Position.Y, minLimit.Y, maxLimit.Y);
+		}
 		Position = new(x, y);
 	}
 }
