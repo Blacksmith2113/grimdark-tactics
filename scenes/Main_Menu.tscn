@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://bktpldi2mon80"]
 
-[ext_resource type="Texture2D" uid="uid://b8c41lx81rgrp" path="res://assets/images/background.jpg" id="1_jfien"]
 [ext_resource type="Script" uid="uid://b0vs5h280daxw" path="res://scripts/MainMenu.cs" id="1_y2rfe"]
+[ext_resource type="Texture2D" uid="uid://b8c41lx81rgrp" path="res://assets/placeholder/background.jpg" id="2_y2rfe"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7g42v"]
-texture = ExtResource("1_jfien")
+texture = ExtResource("2_y2rfe")
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y2rfe"]
 bg_color = Color(0.18717611, 0.18717617, 0.18717602, 1)
@@ -99,4 +99,4 @@ offset_bottom = -166.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/font_size = 45
-text = "World Eaters Game"
+text = "Grimdark Tactics"
